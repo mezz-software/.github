@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="https://avatars.githubusercontent.com/u/362681721?v=4" width="88" height="88" alt="Mezz Software logo">
   <h1>Mezz Software</h1>
   <p>Independent software studio building apps, tools, and experiments across platforms.</p>
 </div>
